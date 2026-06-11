@@ -1,0 +1,12 @@
+2026-06-10 20:26:30,529 | INFO | Drag-and-drop binding could not be configured for the merge list.
+2026-06-10 20:26:30,549 | INFO | Navigated to merge view
+2026-06-10 20:26:49,625 | INFO | Selected file for merge: C:\Users\saura\Downloads\26JUNE.pdf
+2026-06-10 20:26:49,626 | INFO | Selected file for merge: C:\Users\saura\Downloads\2july.pdf
+2026-06-10 20:26:57,532 | INFO | Merge requested for 2 file(s).
+2026-06-10 20:26:57,570 | INFO | Merging input file: C:\Users\saura\Downloads\26JUNE.pdf
+2026-06-10 20:26:57,596 | INFO | Merging input file: C:\Users\saura\Downloads\2july.pdf
+2026-06-10 20:26:57,641 | INFO | Merge completed: C:\Users\saura\Downloads\merged_document.pdf
+2026-06-10 20:26:59,661 | INFO | Merge completed successfully: C:\Users\saura\Downloads\merged_document.pdf
+2026-06-10 20:27:31,777 | INFO | Navigated to extract view
+2026-06-10 20:27:33,868 | INFO | Navigated to merge view
+2026-06-10 20:28:19,754 | INFO | Navigated to about view
